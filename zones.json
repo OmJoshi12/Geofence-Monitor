@@ -1,0 +1,22 @@
+{
+  "zones": [
+    {
+      "id": "zone1",
+      "name": "Central Hub",
+      "type": "circle",
+      "coordinates": [-73.935242, 40.730610],
+      "radius": 500
+    },
+    {
+      "id": "zone2",
+      "name": "Delivery Area",
+      "type": "polygon",
+      "coordinates": [
+        [-73.945, 40.735],
+        [-73.940, 40.735],
+        [-73.940, 40.740],
+        [-73.945, 40.740]
+      ]
+    }
+  ]
+}
